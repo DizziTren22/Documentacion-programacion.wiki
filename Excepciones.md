@@ -14,4 +14,4 @@ Imagen con una muestra de la jerarquía que cuenta java:
 
 ![image](https://user-images.githubusercontent.com/49173553/199020372-2277f55a-2800-4f60-8229-db69fccc67e7.png)
 
-### Nota: Al hacer uso de del stack trace (Traza de la pila) se muestran los métodos llamados del mas reciente al mas antiguo
+Nota: Al hacer uso de del stack trace (Traza de la pila) se muestran los métodos llamados del mas reciente al mas antiguo
