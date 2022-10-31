@@ -8,3 +8,8 @@ Eventos que alteran el flujo del programa
 <img width="771" alt="Captura de Pantalla 2022-10-31 a la(s) 8 22 50 a m" src="https://user-images.githubusercontent.com/49173553/199018081-84c9f99e-0478-4899-a599-656b8c399850.png">
 
 
+# Jerarquia de excepciones
+
+Imagen con una muestra de la jerarquia que cuenta java:
+
+![image](https://user-images.githubusercontent.com/49173553/199020372-2277f55a-2800-4f60-8229-db69fccc67e7.png)
