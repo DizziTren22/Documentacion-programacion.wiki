@@ -1,5 +1,7 @@
 # Encapsulamiento
 
+Consiste en controlar el acceso a los datos que conforman un objeto o instancia de una clase, es decir, configurar la clase para que solamente los métodos de esa clases con sus variables puedan referir a las variables de instancia.
+
 # Modificadores de acceso
 * public -> Puede ser llamada o accedido desde cualquier clase.
 * private -> puede ser llamado solamente dentro de la misma clase.
