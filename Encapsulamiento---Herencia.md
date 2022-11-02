@@ -15,3 +15,8 @@ Consiste en controlar el acceso a los datos que conforman un objeto o instancia 
 Nos referimos al proceso en el cual la **clase hija o subclase** incluirá automáticamente cualquier comportamiento (Método), propiedades (Atributos) públicos o protegidos de otra clase existente
 
 <img width="472" alt="Captura de Pantalla 2022-11-02 a la(s) 4 32 54 p m" src="https://user-images.githubusercontent.com/49173553/199606685-3cbee3d1-9204-40c8-9201-b0d0bebf6b11.png">
+
+### Ventajas herencia
+* Favorece la reutilización de código.
+* Facilita el mantenimiento de las aplicaciones. Podemos cambiar las clases que usamos facilmente.
+* Facilita la extensión de las aplicaciones. Podemos crear nueva clases a partir de otras existentes.
