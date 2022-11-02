@@ -9,3 +9,9 @@ Consiste en controlar el acceso a los datos que conforman un objeto o instancia 
 * default (package private) -> Puede ser llamado solamente desde clases en el mismo paquete. No existe una palabra reservada para el acceso por defecto. Simplemente debes omitir el modificador de acceso.
 
 <img width="729" alt="Captura de Pantalla 2022-10-31 a la(s) 9 18 25 a m" src="https://user-images.githubusercontent.com/49173553/199029749-07a07a92-3590-41e7-a4e4-6b2bf19d72d5.png">
+
+# Herencia
+
+Nos referimos al proceso en el cual la **clase hija o subclase** incluirá automáticamente cualquier comportamiento (Método), propiedades (Atributos) públicos o protegidos de otra clase existente
+
+<img width="472" alt="Captura de Pantalla 2022-11-02 a la(s) 4 32 54 p m" src="https://user-images.githubusercontent.com/49173553/199606685-3cbee3d1-9204-40c8-9201-b0d0bebf6b11.png">
